@@ -170,7 +170,7 @@
     .hero-bg {
       position: absolute;
       inset: 0;
-      background-image: url('fotos/heroimg.webp');
+      background-image: url('assets/img/fotos/hero-desktop.webp');
       background-size: cover;
       background-position: right 30%;
       filter: brightness(0.65);
@@ -1142,7 +1142,7 @@
       .service-photo { height: 200px; }
       .service-photos .service-photo:nth-child(3) { display: none; }
       .elevate-img { height: 340px; position: relative; }
-      .elevate-img img { position: absolute; }
+      .elevate-img img { position: absolute; object-position: center 20%; }
       .elevate-content { padding: 64px 28px; }
       .testimonial-img { height: 320px; padding: 24px; position: relative; }
       .testimonial-img img { position: relative; max-height: 270px; }
@@ -1153,13 +1153,37 @@
       .footer-top { grid-template-columns: 1fr; gap: 36px; }
       .footer-bottom { flex-direction: column; gap: 16px; }
       .rule { margin: 0 28px; }
-      .hero-actions { flex-direction: column; align-items: flex-start; }
+      .hero-actions { flex-direction: column; align-items: stretch; width: 100%; }
+      .btn-primary, .btn-ghost { justify-content: center; }
       .service-item { flex-direction: column; align-items: flex-start; gap: 12px; }
       .service-tags { margin-left: 0; }
     }
 
+    @media (max-width: 768px) {
+      .hero-bg {
+        background-image: url('assets/img/fotos/hero-mobile.webp');
+        background-position: center 15%;
+        filter: brightness(0.82);
+      }
+      .hero-gradient {
+        background: linear-gradient(
+          to top,
+          rgba(20, 29, 43, 0.96) 0%,
+          rgba(20, 29, 43, 0.85) 38%,
+          rgba(20, 29, 43, 0.22) 68%,
+          rgba(20, 29, 43, 0.55) 100%
+        );
+      }
+    }
+
     @media (max-width: 600px) {
-      .hero-content { padding: 0 20px 56px; }
+      nav { padding: 14px 20px; }
+      .nav-brand-name { font-size: 16px; white-space: nowrap; }
+      .nav-cta { display: none; }
+      .hero { height: 100svh; min-height: 600px; }
+      .hero-content { padding: 0 20px 44px; }
+      .hero-title { font-size: clamp(34px, 9vw, 44px); }
+      .hero-sub { font-size: 14px; margin-bottom: 24px; }
       .services { padding: 56px 20px; }
       .about-left { padding: 56px 20px; }
       .elevate-content { padding: 48px 20px; }
@@ -1194,10 +1218,10 @@
   <nav id="nav">
     <div class="nav-brand">
       <a href="index.html" style="display:flex; align-items:center; gap:12px;">
-        <img src="logo2.webp" alt="Sérgio Siriani" class="nav-logo-img" />
+        <img src="assets/img/logo/logo.webp" alt="Sérgio Siriani" class="nav-logo-img" />
         <div class="nav-logo-text">
           <span class="nav-logo">Sérgio Siriani</span>
-          <span class="nav-crp">Psicólogo · CRP 04/XXXXX</span>
+          <span class="nav-crp">Psicólogo · CRP 04/86648</span>
         </div>
       </a>
     </div>
@@ -1279,7 +1303,7 @@
         </div>
       </div>
       <div class="about-img-single" data-reveal>
-        <img src="fotos/objetivo.webp" alt="Sérgio Siriani, psicólogo clínico" />
+        <img src="assets/img/fotos/sobre-home.webp" alt="Sérgio Siriani, psicólogo clínico" />
       </div>
     </div>
   </section>
@@ -1326,7 +1350,7 @@
         <img src="https://images.unsplash.com/photo-1541976844346-f18aeac57b06?w=600&q=85" alt="Espaço de escuta e terapia psicológica" />
       </div>
       <div class="service-photo">
-        <img src="fotos/abraco-indigo.webp" alt="Acolhimento e cuidado emocional" />
+        <img src="assets/img/ilustracoes/abraco-indigo.webp" alt="Acolhimento e cuidado emocional" />
       </div>
       <div class="service-photo">
         <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=600&q=85" alt="Equilíbrio e bem-estar" />
@@ -1374,7 +1398,7 @@
   <!-- TERAPIA ONLINE -->
   <section class="elevate" id="online">
     <div class="elevate-img">
-      <img src="fotos/8.webp" alt="Terapia online" />
+      <img src="assets/img/fotos/terapia-online.webp" alt="Terapia online" />
     </div>
     <div class="elevate-content">
       <h2 class="elevate-title" data-reveal="right">
@@ -1385,7 +1409,8 @@
         <div class="elevate-point" data-reveal="right">Sem deslocamento  – você escolhe o ambiente</div>
         <div class="elevate-point" data-reveal="right">Mesma qualidade e sigilo do atendimento presencial</div>
         <div class="elevate-point" data-reveal="right">Atendimento para todo o Brasil</div>
-        <div class="elevate-point" data-reveal="right">Plataformas seguras e regulamentadas pelo CFP</div>
+        <div class="elevate-point" data-reveal="right">Plataformas seguras</div>
+        <div class="elevate-point" data-reveal="right">Modalidade regulamentada pelo CFP</div>
       </div>
       <a href="https://wa.me/5537991400996?text=Olá%20Sérgio%2C%20gostaria%20de%20saber%20mais%20sobre%20a%20terapia%20online."
          class="elevate-btn" target="_blank" rel="noopener" data-reveal="right">
@@ -1415,7 +1440,7 @@
       </div>
     </div>
     <div class="testimonial-img" data-reveal>
-      <img src="fotos/mao-erguendo-cerebro-azul.webp" alt="Mão segurando cérebro - Sérgio Siriani Psicologia" />
+      <img src="assets/img/ilustracoes/mao-erguendo-cerebro-azul.webp" alt="Mão segurando cérebro - Sérgio Siriani Psicologia" />
     </div>
   </section>
 
@@ -1443,8 +1468,8 @@
           <span class="faq-icon">+</span>
         </div>
         <div class="faq-a">
-          As sessões acontecem por videochamada, em plataformas seguras e
-          aprovadas pelo Conselho Federal de Psicologia (CFP). Você acessa
+          As sessões acontecem por videochamada, em plataformas seguras,
+          modalidade regulamentada pelo Conselho Federal de Psicologia (CFP). Você acessa
           de qualquer dispositivo  – computador, tablet ou celular  – de um
           lugar tranquilo da sua escolha. A dinâmica é a mesma da terapia
           presencial: escuta ativa, sigilo total e construção conjunta do
@@ -1526,7 +1551,7 @@
     <div class="footer-top">
       <div>
         <span class="footer-logo">Sérgio Siriani</span>
-        <span class="footer-crp">Psicólogo · CRP 04/XXXXX</span>
+        <span class="footer-crp">Psicólogo · CRP 04/86648</span>
         <h3 class="footer-headline">
           Dê o primeiro passo.<br><em>Você merece esse cuidado.</em>
         </h3>
@@ -1569,7 +1594,7 @@
     </div>
 
     <div class="footer-bottom">
-      <p class="footer-copy">© 2026 Sérgio Siriani · Psicólogo · CRP 04/XXXXX. Todos os direitos reservados.</p>
+      <p class="footer-copy">© 2026 Sérgio Siriani · Psicólogo · CRP 04/86648. Todos os direitos reservados.</p>
       <ul class="footer-links">
         <li><a href="index.html">Início</a></li>
         <li><a href="sobre.html">Sobre</a></li>

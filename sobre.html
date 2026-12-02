@@ -606,9 +606,11 @@
       .bio-section, .session-info { grid-template-columns: 1fr; }
       .bio-left { padding: 72px 28px; }
       .bio-main-img { height: 360px; min-height: unset; }
+      .bio-main-img img { object-position: center 20%; }
       .pillars-section { padding: 72px 28px; }
       .pillars-grid { grid-template-columns: 1fr; gap: 24px; }
       .session-info-img { height: 320px; }
+      .session-info-img img { object-position: center 20%; }
       .session-info-content { padding: 64px 28px; }
       footer { padding: 72px 28px 44px; }
       .footer-top { grid-template-columns: 1fr; gap: 36px; }
@@ -616,6 +618,9 @@
     }
 
     @media (max-width: 600px) {
+      nav { padding: 14px 20px; }
+      .nav-brand-name { font-size: 16px; white-space: nowrap; }
+      .nav-cta { display: none; }
       .page-hero { padding: 90px 20px 40px; }
       .bio-left { padding: 56px 20px; }
       .pillars-section { padding: 56px 20px; }
@@ -642,10 +647,10 @@
   <nav id="nav">
     <div class="nav-brand">
       <a href="index.html" style="display:flex; align-items:center; gap:12px;">
-        <img src="logo2.webp" alt="Sérgio Siriani" class="nav-logo-img" />
+        <img src="assets/img/logo/logo.webp" alt="Sérgio Siriani" class="nav-logo-img" />
         <div class="nav-logo-text">
           <span class="nav-logo">Sérgio Siriani</span>
-          <span class="nav-crp">Psicólogo · CRP 04/XXXXX</span>
+          <span class="nav-crp">Psicólogo · CRP 04/86648</span>
         </div>
       </a>
     </div>
@@ -709,7 +714,7 @@
     </div>
     <div class="bio-right">
       <div class="bio-main-img">
-        <img src="fotos/3.webp" alt="Sérgio Siriani, psicólogo clínico" />
+        <img src="assets/img/fotos/sobre-bio.webp" alt="Sérgio Siriani, psicólogo clínico" />
       </div>
     </div>
   </section>
@@ -762,7 +767,7 @@
   <!-- HOW SESSIONS WORK -->
   <section class="session-info">
     <div class="session-info-img">
-      <img src="fotos/4.webp" alt="Sérgio Siriani" />
+      <img src="assets/img/fotos/sobre-sessao.webp" alt="Sérgio Siriani" />
     </div>
     <div class="session-info-content">
       <h2 class="session-info-title" data-reveal="right">
@@ -798,7 +803,7 @@
     <div class="footer-top">
       <div>
         <span class="footer-logo">Sérgio Siriani</span>
-        <span class="footer-crp">Psicólogo · CRP 04/XXXXX</span>
+        <span class="footer-crp">Psicólogo · CRP 04/86648</span>
         <h3 class="footer-headline">
           Dê o primeiro passo.<br><em>Você merece esse cuidado.</em>
         </h3>
@@ -841,7 +846,7 @@
     </div>
 
     <div class="footer-bottom">
-      <p class="footer-copy">© 2026 Sérgio Siriani · Psicólogo · CRP 04/XXXXX. Todos os direitos reservados.</p>
+      <p class="footer-copy">© 2026 Sérgio Siriani · Psicólogo · CRP 04/86648. Todos os direitos reservados.</p>
       <ul class="footer-links">
         <li><a href="index.html">Início</a></li>
         <li><a href="sobre.html">Sobre</a></li>
